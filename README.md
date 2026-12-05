@@ -1,0 +1,26 @@
+# Baromètre 2026 des prix de la greffe de cheveux : France et Istanbul (relevé du 20-11-2026)
+
+**Auteur :** Global Health Hair, département marketing · **Licence :** CC BY 4.0
+**Page d'origine (méthode complète, sources et mises à jour) :** https://greffecheveuxturquie.com/barometre-greffe-cheveux-2026/?utm_source=github&utm_medium=referral&utm_campaign=fr-portails
+
+## Conflit d'intérêts
+L'auteur vend le même service (greffe de cheveux à Istanbul). C'est pourquoi le baromètre ne reprend que des phrases et des prix publiés par les cliniques elles-mêmes, avec la source de chacun, sans jugement de qualité. Nos propres prix sont exclus du calcul.
+
+## Contenu
+- `prix-france.csv` : 5 cliniques en France. Pour chacune : clinique, prix publié, ce que la clinique indique, citation exacte, URL de la source et date du relevé.
+- `prix-istanbul.csv` : 6 cliniques à Istanbul, avec les mêmes champs et la valeur retenue pour la médiane.
+
+## Méthode
+- Lecture des pages tarifaires publiques de chaque clinique le 20-11-2026, pour environ 3 000 greffons. Copie de la phrase exacte qui donne le prix.
+- Aucune conversion de devise. Quand une fourchette est publiée, la médiane retient son milieu.
+- Résultat : médiane de 5 850 € en France (5 cliniques) et de 2 700 € à Istanbul (6 cliniques).
+- Les pages sources ont été archivées dans la Wayback Machine (web.archive.org) le jour du relevé.
+
+## Limites
+Les valeurs ne sont pas homogènes : plafond de greffons, hôtel compris ou non, vols non compris. Ce ne sont pas des devis et elles ne garantissent pas un prix pour chaque patient. L'échantillon est petit : c'est un baromètre, pas une statistique de marché.
+
+## Citation
+Global Health Hair (2026). *Baromètre 2026 des prix de la greffe de cheveux : France et Istanbul*. Jeu de données, CC BY 4.0. DOI : [10.5281/zenodo.24563923](https://doi.org/10.5281/zenodo.24563923)
+
+## Contact
+Diagnostic capillaire gratuit sous 24 h : WhatsApp +34 648 423 777 · info@greffecheveuxturquie.com · https://greffecheveuxturquie.com
