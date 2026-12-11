@@ -1,7 +1,7 @@
 # Baromètre 2026 des prix de la greffe de cheveux : France et Istanbul (relevé du 20-11-2026)
 
 **Auteur :** Global Health Hair, département marketing · **Licence :** CC BY 4.0
-**Page d'origine (méthode complète, sources et mises à jour) :** https://greffecheveuxturquie.com/barometre-greffe-cheveux-2026/?utm_source=github&utm_medium=referral&utm_campaign=fr-portails
+**Page d'origine (méthode complète, sources et mises à jour) :** [Baromètre 2026 sur greffecheveuxturquie.com](https://greffecheveuxturquie.com/barometre-greffe-cheveux-2026/?utm_source=github&utm_medium=referral&utm_campaign=fr-portails)
 
 ## Conflit d'intérêts
 L'auteur vend le même service (greffe de cheveux à Istanbul). C'est pourquoi le baromètre ne reprend que des phrases et des prix publiés par les cliniques elles-mêmes, avec la source de chacun, sans jugement de qualité. Nos propres prix sont exclus du calcul.
@@ -23,4 +23,4 @@ Les valeurs ne sont pas homogènes : plafond de greffons, hôtel compris ou non,
 Global Health Hair (2026). *Baromètre 2026 des prix de la greffe de cheveux : France et Istanbul*. Jeu de données, CC BY 4.0. DOI : [10.5281/zenodo.24563923](https://doi.org/10.5281/zenodo.24563923)
 
 ## Contact
-Diagnostic capillaire gratuit sous 24 h : WhatsApp +34 648 423 777 · info@greffecheveuxturquie.com · https://greffecheveuxturquie.com
+Diagnostic capillaire gratuit sous 24 h : WhatsApp +34 648 423 777 · info@greffecheveuxturquie.com · [greffecheveuxturquie.com](https://greffecheveuxturquie.com/?utm_source=github&utm_medium=referral&utm_campaign=fr-portails)
