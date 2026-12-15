@@ -24,3 +24,8 @@ Global Health Hair (2026). *Baromètre 2026 des prix de la greffe de cheveux : F
 
 ## Contact
 Diagnostic capillaire gratuit sous 24 h : WhatsApp +34 648 423 777 · info@greffecheveuxturquie.com · [greffecheveuxturquie.com](https://greffecheveuxturquie.com/?utm_source=github&utm_medium=referral&utm_campaign=fr-portails)
+
+
+## Où retrouver ce baromètre
+
+Le baromètre et ses fiches pratiques sont aussi publiés sur : [Google Sites](https://sites.google.com/view/greffe-cheveux-istanbul-ghh) · [WordPress.com : ce que comprend un forfait à prix fixe](https://greffecheveuxistanbulghh.wordpress.com/2026/12/05/greffe-de-cheveux-a-istanbul-ce-que-comprend-un-forfait-a-prix-fixe/) · [Blogger : ce que couvre le prix](https://greffe-cheveux-istanbul-ghh.blogspot.com/2026/12/greffe-de-cheveux-en-turquie-ce-que.html) · [OverBlog : combien prévoir en 2026](https://greffecheveuxturquie.overblog.fr/2026/12/greffe-de-cheveux-en-turquie-combien-prevoir-en-2026.html) · [Canalblog : 5 questions avant une greffe à Istanbul](https://greffe-cheveux-istanbul.canalblog.com/2026/12/5-questions-a-se-poser-avant-une-greffe-de-cheveux-a-istanbul.html) · [e-monsite : le séjour à Istanbul](https://greffe-cheveux-istanbul-sejour.e-monsite.com/) · [Site123](https://6b1d35bc13856.site123.me/) · [Slides : 5 chiffres avant de réserver](https://slides.com/ghhgrowthops/greffe-de-cheveux-en-turquie-5-chiffres-avant-de-reserver) · [Framer : le forfait en détail](https://greffe-cheveux-istanbul-forfait.framer.website/) · [Comparatif France ou Turquie](https://greffe-france-turquie-prix.long-field-b10a.workers.dev/) · [Linktree](https://linktr.ee/greffecheveuxistanbul) · [bio.site](https://bio.site/greffecheveuxturquie.com)
