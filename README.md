@@ -7,6 +7,7 @@
 L'auteur vend le même service (greffe de cheveux à Istanbul). C'est pourquoi le baromètre ne reprend que des phrases et des prix publiés par les prestataires eux-mêmes, avec la source de chacun, sans jugement de qualité. Nos propres prix sont exclus du calcul.
 
 ## France ou Turquie : les prix en bref
+
 | Environ 3 000 greffons | Prix médian de ce relevé | Ce que couvre le prix |
 |---|---|---|
 | Istanbul (6 offres) | 2 700 € | intervention, hôtel et transferts ; vols en plus |
