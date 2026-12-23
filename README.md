@@ -55,3 +55,7 @@ Le baromètre et ses fiches pratiques sont aussi publiés sur : [Google Sites](h
 ## Acompte, paiement et annulation (relevé du 23-12-2026)
 
 [Acompte pour une greffe de cheveux en Turquie : combien, quand et est-il remboursé ?](acompte-greffe-cheveux-turquie.html) Ce que 8 prestataires d'Istanbul publient sur l'acompte, l'annulation et les frais hors forfait.
+
+## 4 000 greffons (relevé du 23-12-2026)
+
+[4 000 greffons : combien de cheveux, et à quel prix en Turquie ?](4000-greffons-combien-de-cheveux.html) Environ 9 200 cheveux en moyenne, tableau de conversion de 1 000 à 5 000 greffons, et 7 forfaits d'Istanbul comparés pour ce volume : médiane de 2 550 € avec hôtel.
