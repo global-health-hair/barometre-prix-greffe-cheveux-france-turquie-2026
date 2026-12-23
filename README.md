@@ -4,11 +4,15 @@
 **Page d'origine (méthode complète, sources et mises à jour) :** [Baromètre 2026 sur greffecheveuxturquie.com](https://greffecheveuxturquie.com/barometre-greffe-cheveux-2026/?utm_source=github&utm_medium=referral&utm_campaign=fr-portails)
 
 ## Conflit d'intérêts
-L'auteur vend le même service (greffe de cheveux à Istanbul). C'est pourquoi le baromètre ne reprend que des phrases et des prix publiés par les cliniques elles-mêmes, avec la source de chacun, sans jugement de qualité. Nos propres prix sont exclus du calcul.
+L'auteur vend le même service (greffe de cheveux à Istanbul). C'est pourquoi le baromètre ne reprend que des phrases et des prix publiés par les prestataires eux-mêmes, avec la source de chacun, sans jugement de qualité. Nos propres prix sont exclus du calcul.
 
 ## Contenu
 - `prix-france.csv` : 5 cliniques en France. Pour chacune : clinique, prix publié, ce que la clinique indique, citation exacte, URL de la source et date du relevé.
 - `prix-istanbul.csv` : 6 cliniques à Istanbul, avec les mêmes champs et la valeur retenue pour la médiane.
+
+## FUE Saphir et DHI (relevé du 23-12-2026)
+- [Prix de la FUE Saphir et de la DHI en Turquie : 7 offres comparées à Istanbul](https://global-health-hair.github.io/barometre-prix-greffe-cheveux-france-turquie-2026/fue-saphir-dhi.html) : médianes de 2 400 € et 2 850 € avec hôtel et transferts ; supplément DHI de 0 à 600 € chez un même prestataire.
+- `prix-fue-saphir-dhi.csv` : prix des deux techniques, écart, phrases relevées, sources et date.
 
 ## Greffe de barbe (relevé du 23-12-2026)
 - [Prix d'une greffe de barbe en Turquie : 6 forfaits comparés à Istanbul](https://global-health-hair.github.io/barometre-prix-greffe-cheveux-france-turquie-2026/greffe-de-barbe.html) : médiane de 2 200 € avec hôtel et transferts, contre 4 500 € à Paris pour l'intervention seule (5 prix publiés).
