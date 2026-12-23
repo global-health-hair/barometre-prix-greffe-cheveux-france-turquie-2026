@@ -6,9 +6,17 @@
 ## Conflit d'intérêts
 L'auteur vend le même service (greffe de cheveux à Istanbul). C'est pourquoi le baromètre ne reprend que des phrases et des prix publiés par les prestataires eux-mêmes, avec la source de chacun, sans jugement de qualité. Nos propres prix sont exclus du calcul.
 
+## France ou Turquie : les prix en bref
+| Environ 3 000 greffons | Prix médian de ce relevé | Ce que couvre le prix |
+|---|---|---|
+| Istanbul (6 offres) | 2 700 € | intervention, hôtel et transferts ; vols en plus |
+| France (5 cliniques) | 5 850 € | intervention |
+
+Plusieurs prix français sont indicatifs ou « à partir de ». Il existe des offres moins chères et des offres plus chères. Le prix ne suffit pas pour choisir : le suivi après le retour, le nom du médecin qui réalise chaque étape et le recours en cas de problème comptent aussi. Le suivi et la question de qui opère sont comparés dans [Greffe de cheveux : France ou Turquie ?](https://greffecheveuxturquie.com/greffe-cheveux-france-ou-turquie/?utm_source=github&utm_medium=referral&utm_campaign=fr-portails), publié par Global Health Hair, auteur de ce baromètre, qui organise des greffes à Istanbul : ce comparatif n'est pas neutre.
+
 ## Contenu
 - `prix-france.csv` : 5 cliniques en France. Pour chacune : clinique, prix publié, ce que la clinique indique, citation exacte, URL de la source et date du relevé.
-- `prix-istanbul.csv` : 6 cliniques à Istanbul, avec les mêmes champs et la valeur retenue pour la médiane.
+- `prix-istanbul.csv` : 6 offres à Istanbul, avec les mêmes champs et la valeur retenue pour la médiane.
 
 ## FUE Saphir et DHI (relevé du 23-12-2026)
 - [Prix de la FUE Saphir et de la DHI en Turquie : 7 offres comparées à Istanbul](https://global-health-hair.github.io/barometre-prix-greffe-cheveux-france-turquie-2026/fue-saphir-dhi.html) : médianes de 2 400 € et 2 850 € avec hôtel et transferts ; supplément DHI de 0 à 600 € chez un même prestataire.
@@ -19,9 +27,10 @@ L'auteur vend le même service (greffe de cheveux à Istanbul). C'est pourquoi l
 - `prix-barbe.csv` : établissement, prix retenu, nuits d'hôtel, phrase relevée, source et date.
 
 ## Méthode
-- Lecture des pages tarifaires publiques de chaque clinique le 20-11-2026, pour environ 3 000 greffons. Copie de la phrase exacte qui donne le prix.
+- Lecture des pages tarifaires publiques de chaque prestataire le 20-11-2026, pour environ 3 000 greffons. Copie de la phrase exacte qui donne le prix.
+- Prix publiés par chaque prestataire sur son propre site. L'un d'eux, Renaissance Clinique, se présente dans ses mentions légales comme une plateforme d'intermédiation.
 - Aucune conversion de devise. Quand une fourchette est publiée, la médiane retient son milieu.
-- Résultat : médiane de 5 850 € en France (5 cliniques) et de 2 700 € à Istanbul (6 cliniques).
+- Résultat : médiane de 5 850 € en France (5 cliniques) et de 2 700 € à Istanbul (6 offres).
 - Les pages sources ont été archivées dans la Wayback Machine (web.archive.org) le jour du relevé.
 
 ## Limites
