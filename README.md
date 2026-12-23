@@ -19,6 +19,10 @@ Plusieurs prix français sont indicatifs ou « à partir de ». Il existe des of
 - `prix-france.csv` : 5 cliniques en France. Pour chacune : clinique, prix publié, ce que la clinique indique, citation exacte, URL de la source et date du relevé.
 - `prix-istanbul.csv` : 6 offres à Istanbul, avec les mêmes champs et la valeur retenue pour la médiane.
 
+## Accompagnement des patients français (relevé du 23-12-2026)
+- [Quelles cliniques de greffe de cheveux en Turquie accompagnent les patients français ? 8 offres comparées](https://global-health-hair.github.io/barometre-prix-greffe-cheveux-france-turquie-2026/accompagnement-patients-francais.html) : langue, séjour, suivi après le retour et qui réalise l'intervention.
+- `accompagnement-patients-francais.csv` : phrases relevées, sources et date.
+
 ## FUE Saphir et DHI (relevé du 23-12-2026)
 - [Prix de la FUE Saphir et de la DHI en Turquie : 7 offres comparées à Istanbul](https://global-health-hair.github.io/barometre-prix-greffe-cheveux-france-turquie-2026/fue-saphir-dhi.html) : médianes de 2 400 € et 2 850 € avec hôtel et transferts ; supplément DHI de 0 à 600 € chez un même prestataire.
 - `prix-fue-saphir-dhi.csv` : prix des deux techniques, écart, phrases relevées, sources et date.
