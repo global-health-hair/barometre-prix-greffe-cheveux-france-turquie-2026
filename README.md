@@ -10,6 +10,10 @@ L'auteur vend le même service (greffe de cheveux à Istanbul). C'est pourquoi l
 - `prix-france.csv` : 5 cliniques en France. Pour chacune : clinique, prix publié, ce que la clinique indique, citation exacte, URL de la source et date du relevé.
 - `prix-istanbul.csv` : 6 cliniques à Istanbul, avec les mêmes champs et la valeur retenue pour la médiane.
 
+## Greffe de barbe (relevé du 23-12-2026)
+- [Prix d'une greffe de barbe en Turquie : 6 forfaits comparés à Istanbul](https://global-health-hair.github.io/barometre-prix-greffe-cheveux-france-turquie-2026/greffe-de-barbe.html) : médiane de 2 200 € avec hôtel et transferts, contre 4 500 € à Paris pour l'intervention seule (5 prix publiés).
+- `prix-barbe.csv` : établissement, prix retenu, nuits d'hôtel, phrase relevée, source et date.
+
 ## Méthode
 - Lecture des pages tarifaires publiques de chaque clinique le 20-11-2026, pour environ 3 000 greffons. Copie de la phrase exacte qui donne le prix.
 - Aucune conversion de devise. Quand une fourchette est publiée, la médiane retient son milieu.
