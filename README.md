@@ -55,7 +55,7 @@ Les valeurs ne sont pas homogènes : plafond de greffons, hôtel compris ou non,
 Global Health Hair (2026). *Baromètre 2026 des prix de la greffe de cheveux : France et Istanbul*. Jeu de données, CC BY 4.0. DOI : [10.5281/zenodo.24563923](https://doi.org/10.5281/zenodo.24563923)
 
 ## Contact
-Diagnostic capillaire gratuit sous 24 h : WhatsApp +34 648 423 777 · info@greffecheveuxturquie.com · [greffecheveuxturquie.com](https://greffecheveuxturquie.com/?utm_source=github&utm_medium=referral&utm_campaign=fr-portails)
+Diagnostic capillaire gratuit sous 24 h : [Demander un devis sur WhatsApp : +34 648 423 777](https://wa.me/34648423777?text=Bonjour%2C%20je%20souhaite%20un%20devis%20%5BR%C3%A9f.%20FR-github-portada%5D) · info@greffecheveuxturquie.com · [greffecheveuxturquie.com](https://greffecheveuxturquie.com/?utm_source=github&utm_medium=referral&utm_campaign=fr-portails)
 
 
 ## Où retrouver ce baromètre
