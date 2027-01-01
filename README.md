@@ -3,6 +3,8 @@
 **Auteur :** Global Health Hair, département marketing · **Licence :** CC BY 4.0
 **Page d'origine (méthode complète, sources et mises à jour) :** [Baromètre 2026 sur greffecheveuxturquie.com](https://greffecheveuxturquie.com/barometre-greffe-cheveux-2026/?utm_source=github&utm_medium=referral&utm_campaign=fr-portails)
 
+**Édition 2027 :** [les prix publiés par 42 prestataires, relus le 1er janvier 2027](https://greffecheveuxturquie.com/barometre-prix-greffe-cheveux-2027/?utm_source=github&utm_medium=referral&utm_campaign=fr-portails) (32 à Istanbul, 10 en France), avec les sources et les offres écartées. Médianes pour environ 3 000 greffons : 2 495 € à Istanbul, hôtel et transferts compris, vols en plus ; 5 100 € en France pour l'intervention. L'échantillon a changé : ces chiffres ne mesurent pas une évolution par rapport à novembre. Les tableaux ci-dessous restent ceux de 2026.
+
 ## Conflit d'intérêts
 L'auteur vend le même service (greffe de cheveux à Istanbul). C'est pourquoi le baromètre ne reprend que des phrases et des prix publiés par les prestataires eux-mêmes, avec la source de chacun, sans jugement de qualité. Nos propres prix sont exclus du calcul.
 
